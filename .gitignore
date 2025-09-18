@@ -1,0 +1,39 @@
+# Python virtual environment
+.venv/
+
+# Bytecode caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# IDE config
+/.idea/
+.vscode/
+
+# Logs / temp
+*.log
+*.tmp
+
+# Pip-tools / wheels
+pip-wheel-metadata/
+
+# Generated artifacts
+color_deconvolution_example.png
+forensic_document_example.png
+fingerprint_processing_example.png
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
